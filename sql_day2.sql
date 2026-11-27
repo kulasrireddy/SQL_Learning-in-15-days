@@ -1,0 +1,14 @@
+-- Queries
+-- specific column, distinct columns, not equal, equal
+-- 1. select name from students;
+-- 2. select name, age, course from students;
+-- 3. select * from students where course = 'MCA';
+-- 4. select * from students where marks > 85;
+-- 5. select distinct course from students;
+-- 6. select * from students where age < 23;
+-- 7. select * from students where marks >= 90;
+-- 8. select * from students where course != 'MCA';
+-- 9. select name from students where marks < 90;
+-- 10. select name, marks from students where age = 22;
+-- 11. select distinct age from students where course = 'MCA';
+-- 12. select name, course, marks from students where marks <= 88;
